@@ -1,48 +1,41 @@
-# Estcool9 — Projects
+# Projets publics d'Esteban Bueno
 
-A curated index of public repositories, experiments and reusable developer tools by [@Estcool9](https://github.com/Estcool9).
+Index des dépôts de [@Estcool9](https://github.com/Estcool9), mis à jour le 23 décembre 2026. Les projets sont racontés sur [est1.dev](https://est1.dev).
 
-## Infrastructure, MCP and document workflows
+## Home Assistant
 
-| Project | Role |
-|---|---|
-| [Overleaf Remote MCP Gateway](https://github.com/Estcool9/overleaf-mcp-quickstart) | Host-neutral Overleaf Web MCP launcher, per-user runtime isolation and MCPHub reference adapter. |
-| [Open WebUI Infrastructure Helper](https://github.com/Estcool9/openwebui-infrastructure-helper) | Reusable infrastructure and MCPHub OAuth Agent Skills. |
+| Dépôt | Ce qu'il fait | État |
+|---|---|---|
+| [SpaLink](https://github.com/Estcool9/SpaLink) | Pilote un spa Bestway en local ou par le cloud | Version stable |
+| [Ecactus-Energy](https://github.com/Estcool9/Ecactus-Energy) | Lit la production, la consommation et la batterie Ecactus Ecos | Version stable |
+| [casud-home-assistant](https://github.com/Estcool9/casud-home-assistant) | Calendrier officiel de collecte des déchets CASUD | Publié |
 
-## Embedded systems and protocol research
+## Agents, MCP et modèles locaux
 
-| Project | Role |
-|---|---|
-| [Flipsky ESC Protocol Analysis](https://github.com/Estcool9/flipsky-esc-protocol-analysis) | ESC protocol and firmware research, BLE/GATT, UART and CAN documentation. |
+| Dépôt | Ce qu'il fait | État |
+|---|---|---|
+| [pelican-mcp-universal](https://github.com/Estcool9/pelican-mcp-universal) | Plugin et serveur MCP pour le panel Pelican | Publié |
+| [orcaslicer-mcp](https://github.com/Estcool9/orcaslicer-mcp) | Prépare des impressions 3D avec OrcaSlicer | Publié |
+| [github-lite-mcp](https://github.com/Estcool9/github-lite-mcp) | Trois outils courts pour lire des pull requests | Première version |
+| [overleaf-mcp-quickstart](https://github.com/Estcool9/overleaf-mcp-quickstart) | Lanceur et recette Docker pour Overleaf Web MCP | Publié |
+| [mcphub-integrations](https://github.com/Estcool9/mcphub-integrations) | Recettes et tests de compatibilité pour MCPHub | En développement |
+| [llama-manager-cli](https://github.com/Estcool9/llama-manager-cli) | Gère des serveurs llama.cpp et des modèles GGUF | Première version |
 
-## Web, automation and community projects
+## Web, serveurs et automatisation
 
-| Project | Role |
-|---|---|
-| [Bulkwart Register](https://github.com/Estcool9/Bulkwart-register) | Registration-related automation. |
-| [Website Kanaye](https://github.com/Estcool9/website-kanaye) | Student collective website. |
-| [CoreProtect AutoBuild](https://github.com/Estcool9/CoreProtect-AutoBuild) | Automated CoreProtect build pipeline. |
-| [Projetdefou](https://github.com/Estcool9/Projetdefou) | Frontend/CSS project. |
+| Dépôt | Ce qu'il fait | État |
+|---|---|---|
+| [nuit-de-l-info-2026](https://github.com/Estcool9/nuit-de-l-info-2026) | Musée interactif de l'équipe ESIONE, défi qualité Toyota | Terminé |
+| [overleaf-cep](https://github.com/Estcool9/overleaf-cep) | Distribution auto-hébergée d'Overleaf, lignée CE+ | En cours, pas prêt pour la production |
+| [CoreProtect-AutoBuild](https://github.com/Estcool9/CoreProtect-AutoBuild) | Compile les versions de développement de CoreProtect | Automatique |
+| [Bulkwart-register](https://github.com/Estcool9/Bulkwart-register) | Inscriptions avec validation pour Stalwart et Bulwark | Publié |
+| [website-kanaye](https://github.com/Estcool9/website-kanaye) | Site vitrine d'une confiserie réunionnaise | Terminé |
+| [Projetdefou](https://github.com/Estcool9/Projetdefou) | Dossier interactif sur les perturbateurs endocriniens | Terminé |
 
-## Integration map
+## Rétro-ingénierie
 
-- **Overleaf Gateway ↔ Open WebUI skills:** the gateway handles Overleaf MCP sessions; the skills document safe operation and troubleshooting around the host infrastructure.
-- **Overleaf Gateway ↔ private MCPHub adapter:** the public project is the generic baseline; the private adapter is installation-specific and must not be copied blindly.
-- **GitHub profile ↔ this catalogue:** the profile highlights selected public work; this repository is the navigable public index.
-- Embedded research remains separate from the infrastructure and web stacks.
+| Dépôt | Ce qu'il fait | État |
+|---|---|---|
+| [flipsky-esc-protocol-analysis](https://github.com/Estcool9/flipsky-esc-protocol-analysis) | Protocole FTESC : trames, CRC, Bluetooth et CAN, hors ligne | En cours |
 
-## Install the Open WebUI skills
-
-In Open WebUI, open **Workspace → Skills → Create → Import from URL** and paste:
-
-    https://github.com/Estcool9/openwebui-infrastructure-helper
-
-Review the import preview and select the skill folders. To publish a skill to Open WebUI Community, use its **Share** action and complete the listing on openwebui.com. Importing from GitHub does not itself publish a marketplace listing.
-
-## Privacy
-
-This public catalogue lists public repositories only. Private applications, private infrastructure customizations, server inventories, Overleaf project IDs and credentials are intentionally excluded.
-
-## Profile
-
-[GitHub profile](https://github.com/Estcool9) · [Portfolio](https://est1.dev/)
+Les dépôts privés, les configurations de serveurs et les identifiants ne figurent pas ici.
